@@ -1,0 +1,99 @@
+# Siddiqur Rahman (Turjoy): full profile
+
+Source site: https://turjoy.boostingagencyofficial.site/
+Company site: https://boostingagencyofficial.site/
+Figures marked "stated" are provided by Turjoy himself.
+
+## Summary
+Siddiqur Rahman, known as Turjoy, is a digital marketing strategist, branding and business growth consultant and AI automation specialist based in Dhaka, Bangladesh. He is the Founder and CEO of Boosting Agency BD, a full-service digital marketing agency founded in 2021. He holds a B.Sc. in Computer Science & Engineering from Bangladesh University of Business and Technology (BUBT), 2024.
+
+## Key figures (stated)
+- Experience: 6+ years
+- Campaigns run: 5000+
+- Happy clients: 1000+
+- Ad spend managed: $5M+ (about 50 lakh USD)
+- Total reach delivered: 1 billion+
+
+## Contact
+- Phone / WhatsApp: +880 1518 961899
+- Agency address: Mirpur, Dhaka-1216, Bangladesh
+- Agency site: https://boostingagencyofficial.site/
+- Agency Facebook: https://www.facebook.com/boostingagencyofficial
+- Turjoy on Facebook: https://www.facebook.com/profile.php?id=100087737575645
+- Response time: within 24 hours. Free 30-minute strategy consultation.
+
+## Services
+- Facebook & Instagram Ads: audience targeting, A/B testing, retargeting, lead generation ads, e-commerce catalog ads, Story and Reel ads
+- Google Ads: Search, Display, YouTube, Shopping, Performance Max, remarketing
+- SEO: technical audits, on-page, content strategy, link building, local SEO, e-commerce SEO
+- Website development (full-stack): custom sites, e-commerce, WordPress, Shopify, React/Next.js, landing pages, speed and SEO optimization
+- Web app and software development: web apps, dashboards, APIs, databases, integrations
+- Business process automation: n8n/Make/Zapier workflows, WhatsApp and Messenger bots, CRM sync, automated reports, Python scripts
+- Digital marketing strategy: market research, competitor analysis, channel strategy, budget allocation, KPIs, growth roadmap
+- Branding and design: logo, identity systems, guidelines, collateral, social graphics, packaging
+- Content and video production: video, social content, blog writing, copywriting, photography, motion graphics
+- AI automation: chatbots, marketing automation, AI analytics, customer service automation, email automation, CRM integration
+- AI agent build: autonomous agents, customer service bots, webhook integrations, lead pipeline automation
+- Lead generation campaigns, e-commerce ads scaling, social media growth strategy, YouTube marketing
+- Marketing analytics and tracking: Meta Pixel, Conversion API (CAPI), GA4, Google Tag Manager, server-side tracking, automated reporting
+
+## Process
+1. Discovery and business analysis
+2. Strategy and planning
+3. Campaign setup and implementation
+4. Tracking, testing and optimization (Meta Pixel, CAPI, GA4, Tag Manager)
+5. Reporting and continuous improvement
+
+## Verified results (Meta Ads Manager screenshots on the agency site)
+Message-lead campaigns:
+- Promotional offer: 226 messages, $0.02 each, $4.00 spent
+- New engagement lead campaign: 911 messages, $0.05 each, $49.94 spent
+- $35-budget campaign: 1,359 messages, $0.02 each, $28.96 spent
+- Rishat Ridi Leather: 2,946 messages, $0.03 each, $102.33 spent
+- Rishat Leather, 47-campaign account: 14,791+ messages, $0.02 to $0.05 each, $1,266.76 spent, 1.04M+ reach
+Website purchase campaigns:
+- Unique Point (CAPI + Pixel): 542 purchases, $1.86 each, $1,010.25 spent
+- Single-day flash scaling: 114 purchases, $0.91 each, $103.50 spent
+- Direct checkout: 45 purchases, $1.64 each, $73.97 spent
+- Micro-budget launch: 9 purchases, $0.56 each, $5.07 spent
+- Multi-ad-set campaign: 87 purchases, $1.70 each, $147.85 spent
+Client case highlights: catalog retargeting and purchase event automation for a fashion and retail client; server-side GTM and Meta CAPI with a near 100% event delivery match rate and deduplication; WhatsApp and showroom consultations for a home décor client.
+
+## Skills and tools
+- Advertising: Meta Ads Manager, Google Ads, YouTube Advertising, TikTok Ads Manager, Meta Commerce Manager
+- Analytics and tracking: Meta Pixel, Meta CAPI, GA4, Google Tag Manager, server-side tracking, Stape.io
+- Branding and strategy: brand positioning, visual identity, full-funnel architecture, CRO, customer acquisition, competitive benchmarking
+- AI and automation: autonomous agents, customer service bots, Zapier / Make, webhooks, automated reporting, lead pipeline automation
+- Engineering: TypeScript, React, Next.js, Node.js, Python, REST APIs, SQL, Tailwind CSS
+- Security: ethical hacking fundamentals, web application security, API token management, data privacy hygiene
+
+## Certifications
+Meta Blueprint; Google Ads; Google Data Analytics Professional Certificate (Google / Coursera); HubSpot Marketing Software; Ethical Hacking (Creative IT Institute).
+
+## Experience
+- 2021 to present: Founder & CEO, Boosting Agency BD (Dhaka)
+- Earlier: Senior Social Media Marketer & Brand Strategist, Algonest (remote)
+- Earlier: Digital Marketing Specialist, Robo Tech Valley (Dhaka)
+- 2024: B.Sc. Computer Science & Engineering, BUBT
+
+## Boosting Agency BD
+Mission: give businesses of all sizes digital marketing solutions that drive growth, revenue and lasting brand value.
+Vision: become the most trusted digital marketing partner for businesses in South Asia.
+Values: innovation, transparency, excellence, collaboration.
+Founded 2021 as a two-person operation; now a full-service agency.
+Team: Siddiqur Rahman (Founder & CEO); Joynal Abedin (Joy), Marketing Technology & Creative Lead; Mohidul Islam Sojib, Head of Performance Marketing & Strategy; Abir Islam Joy, Creative Media Buyer & Growth Strategist; Azom, Performance Marketing & eCommerce Specialist.
+
+## Featured clients (49 pages)
+Fashion & Retail: Unique Point, Secret Beauty Hub, Nahar Atelier, Denim Point, STP Collection, STP Collection (Secondary Page), Fajar Fashion, Black Soul, Denimora Fashion, Elegant Style's BD, Mariam Collections, TrendZet BD, Poree's Studio, Unlimited Jersey Deals, Beauty-health, Enhance by Armin
+Furniture & Home Décor: UpScale Decor, Elegant Furniture, Furniture Expert, Rainbow Furniture Mart, Dominate Furniture BD, Opulent Furniture, Furniture Creation's BD, Sajghor Furniture, Meghna-Furniture, Elite Furniture BD, Furniture Garden, Laila - Furniture & Interior, RAZ Furniture BD, Zara Furniture BD
+Education & Professional Services: BIMUR, Audition Student Consultancy, Doctors Thesis Centre, IELTS Point, Sunnah Holding LTD, Extropy Ltd
+E-commerce: SURAH, Dubai Haul BD, rongerhat.com, সব-Rokom
+Other Businesses: HAOR TEX, VIP AC Service, Heaven Touch Tourism Ltd., Blue Moon Electric & Electronics, Dhakastho Charbhadrasan Students' Association, Mashrafe Sports Corner, SendEx International, Eat My Cake, HMC 1
+Many more clients run campaigns with the agency beyond these featured pages.
+
+## FAQ
+Q: Who is Turjoy? A: The nickname of Siddiqur Rahman, a digital marketing strategist from Dhaka and Founder & CEO of Boosting Agency BD.
+Q: What does he offer? A: Facebook and Instagram Ads, Google Ads, SEO, web design, branding, content and video, tracking and analytics, and AI automation.
+Q: How much experience? A: Stated: 6+ years, 5000+ campaigns, 1000+ happy clients, $5M+ ad spend managed, 1B+ total reach.
+Q: Where is the agency? A: Mirpur, Dhaka-1216, Bangladesh.
+Q: How to contact? A: WhatsApp or phone +880 1518 961899.

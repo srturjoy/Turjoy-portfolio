@@ -1,0 +1,48 @@
+{
+  "name": "Siddiqur Rahman",
+  "nickname": "Turjoy",
+  "role": "Founder & CEO, Boosting Agency BD",
+  "titles": ["Digital Marketing Strategist", "Branding & Business Growth Consultant", "AI Automation Specialist"],
+  "stated_figures": {
+    "experience_years": "6+",
+    "campaigns_run": "5000+",
+    "happy_clients": "1000+",
+    "ad_spend_managed": "$5M+ (about 50 lakh USD)",
+    "total_reach": "1 billion+"
+  },
+  "education": "B.Sc. in Computer Science & Engineering, BUBT (2024)",
+  "location": "Dhaka, Bangladesh",
+  "contact": {
+    "phone_whatsapp": "+880 1518 961899",
+    "agency_address": "Mirpur, Dhaka-1216, Bangladesh",
+    "agency_site": "https://boostingagencyofficial.site/",
+    "agency_facebook": "https://www.facebook.com/boostingagencyofficial",
+    "personal_facebook": "https://www.facebook.com/profile.php?id=100087737575645"
+  },
+  "services": ["Facebook & Instagram Ads", "Google Ads", "SEO", "Website development (full-stack)", "Web app & software development", "Business process automation", "Digital marketing strategy", "Branding & design", "Content & video production", "AI automation", "AI agent build", "Lead generation", "E-commerce ads scaling", "Marketing analytics & tracking", "Social media growth", "YouTube marketing"],
+  "certifications": ["Meta Blueprint", "Google Ads", "Google Data Analytics Professional Certificate", "HubSpot Marketing Software", "Ethical Hacking (Creative IT Institute)"],
+  "experience": [
+    {"period": "2021-present", "role": "Founder & CEO", "org": "Boosting Agency BD"},
+    {"role": "Senior Social Media Marketer & Brand Strategist", "org": "Algonest"},
+    {"role": "Digital Marketing Specialist", "org": "Robo Tech Valley"}
+  ],
+  "verified_results_meta_ads_manager": [
+    {"type": "messages", "result": 226, "cost_per_result": "$0.02", "spent": "$4.00"},
+    {"type": "messages", "result": 911, "cost_per_result": "$0.05", "spent": "$49.94"},
+    {"type": "messages", "result": 1359, "cost_per_result": "$0.02", "spent": "$28.96"},
+    {"type": "messages", "result": 2946, "cost_per_result": "$0.03", "spent": "$102.33", "client": "Rishat Ridi Leather"},
+    {"type": "messages", "result": "14791+", "cost_per_result": "$0.02-$0.05", "spent": "$1,266.76", "note": "47 campaigns, 1.04M+ reach"},
+    {"type": "purchases", "result": 542, "cost_per_result": "$1.86", "spent": "$1,010.25", "client": "Unique Point"},
+    {"type": "purchases", "result": 114, "cost_per_result": "$0.91", "spent": "$103.50"},
+    {"type": "purchases", "result": 45, "cost_per_result": "$1.64", "spent": "$73.97"},
+    {"type": "purchases", "result": 9, "cost_per_result": "$0.56", "spent": "$5.07"},
+    {"type": "purchases", "result": 87, "cost_per_result": "$1.70", "spent": "$147.85"}
+  ],
+  "featured_client_pages": 49,
+  "links": {
+    "site": "https://turjoy.boostingagencyofficial.site/",
+    "llms_txt": "https://turjoy.boostingagencyofficial.site/llms.txt",
+    "llms_full_txt": "https://turjoy.boostingagencyofficial.site/llms-full.txt",
+    "sitemap": "https://turjoy.boostingagencyofficial.site/sitemap.xml"
+  }
+}

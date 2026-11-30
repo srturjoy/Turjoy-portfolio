@@ -1,0 +1,33 @@
+# Siddiqur Rahman (Turjoy)
+
+> Siddiqur Rahman, known as Turjoy, is a digital marketing strategist from Dhaka, Bangladesh, and the Founder & CEO of Boosting Agency BD. He works on performance marketing (Meta Ads, Google Ads), conversion tracking (Meta Pixel, Conversion API, GA4, Google Tag Manager), SEO, website and web app development, business automation, branding and AI automation. Figures below are stated by Turjoy.
+
+## Key facts
+- Name: Siddiqur Rahman, nickname Turjoy
+- Role: Founder & CEO, Boosting Agency BD (founded 2021)
+- Experience: 6+ years
+- Campaigns run: 1000+
+- Happy clients: 1000+
+- Ad spend managed: $5M+ (about 50 lakh USD)
+- Education: B.Sc. in Computer Science & Engineering, Bangladesh University of Business and Technology (BUBT), 2024
+- Location: Dhaka, Bangladesh. Agency office: Mirpur, Dhaka-1216
+- Phone / WhatsApp: +880 1518 961899
+
+## Pages
+- [Home](https://turjoy.boostingagencyofficial.site/): overview and highlights
+- [About](https://turjoy.boostingagencyofficial.site/about): biography and approach
+- [Services](https://turjoy.boostingagencyofficial.site/services): Facebook & Instagram Ads, Google Ads, SEO, website and web app development, business automation, branding, content & video, AI automation, analytics and tracking
+- [Results](https://turjoy.boostingagencyofficial.site/results): verified Meta Ads Manager campaign results
+- [Process](https://turjoy.boostingagencyofficial.site/process): five-step working process
+- [Skills](https://turjoy.boostingagencyofficial.site/skills): tools, certifications and education
+- [Experience](https://turjoy.boostingagencyofficial.site/experience): career history
+- [Agency](https://turjoy.boostingagencyofficial.site/agency): Boosting Agency BD, mission, values and team
+- [Clients](https://turjoy.boostingagencyofficial.site/clients): 49 featured client pages across fashion, furniture, e-commerce, education and local businesses
+- [Contact](https://turjoy.boostingagencyofficial.site/contact)
+
+## External
+- [Boosting Agency BD](https://boostingagencyofficial.site/)
+- [Agency Facebook](https://www.facebook.com/boostingagencyofficial)
+- [Sitemap](https://turjoy.boostingagencyofficial.site/sitemap.xml)
+- [Full profile in plain text](https://turjoy.boostingagencyofficial.site/llms-full.txt)
+- [Structured profile (JSON)](https://turjoy.boostingagencyofficial.site/profile.json)
