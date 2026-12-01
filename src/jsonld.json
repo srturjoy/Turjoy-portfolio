@@ -36,7 +36,8 @@
    "sameAs": [
     "https://boostingagencyofficial.site/",
     "https://www.facebook.com/profile.php?id=100087737575645"
-   ]
+   ],
+   "email": "turjoy144@gmail.com"
   },
   {
    "@type": "Organization",
@@ -58,7 +59,8 @@
    "sameAs": [
     "https://www.facebook.com/boostingagencyofficial"
    ],
-   "description": "Digital marketing agency: Facebook and Instagram Ads, Google Ads, SEO, web design, branding, content and AI automation."
+   "description": "Digital marketing agency: Facebook and Instagram Ads, Google Ads, SEO, web design, branding, content and AI automation.",
+   "email": "turjoy144@gmail.com"
   },
   {
    "@type": "WebSite",
@@ -116,7 +118,7 @@
      "name": "How can I contact Turjoy?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "By WhatsApp or phone at +880 1518 961899."
+      "text": "By email at turjoy144@gmail.com, on Signal or by phone at +880 1518 961899."
      }
     }
    ]
