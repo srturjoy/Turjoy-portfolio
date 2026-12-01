@@ -40,9 +40,9 @@
   ],
   "featured_client_pages": 49,
   "links": {
-    "site": "https://turjoy.boostingagencyofficial.site/",
-    "llms_txt": "https://turjoy.boostingagencyofficial.site/llms.txt",
-    "llms_full_txt": "https://turjoy.boostingagencyofficial.site/llms-full.txt",
-    "sitemap": "https://turjoy.boostingagencyofficial.site/sitemap.xml"
+    "site": "{{SITE}}/",
+    "llms_txt": "{{SITE}}/llms.txt",
+    "llms_full_txt": "{{SITE}}/llms-full.txt",
+    "sitemap": "{{SITE}}/sitemap.xml"
   }
 }

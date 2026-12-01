@@ -1,0 +1,3 @@
+# Cloudflare Pages redirects. Pages already maps /about.html -> /about and /index.html -> /
+/home / 301
+/index /  301

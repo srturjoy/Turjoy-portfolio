@@ -1,0 +1,86 @@
+{
+  "siteUrl": "https://turjoy.boostingagencyofficial.site",
+  "siteName": "Turjoy | Siddiqur Rahman",
+  "author": "Siddiqur Rahman (Turjoy)",
+  "twitterHandle": "",
+  "themeColor": "#0d0810",
+  "ogImage": "/og-image.jpg",
+  "pages": {
+    "home": {
+      "title": "Turjoy (Siddiqur Rahman) | Digital Marketing Strategist, Dhaka",
+      "description": "Siddiqur Rahman (Turjoy), Founder & CEO of Boosting Agency BD, Dhaka. Meta Ads, Google Ads, SEO, web and AI automation. 6+ years, 5000+ campaigns.",
+      "priority": "1.0",
+      "changefreq": "weekly"
+    },
+    "about": {
+      "title": "About Turjoy (Siddiqur Rahman) | Founder & CEO, Boosting Agency BD",
+      "description": "Meet Siddiqur Rahman (Turjoy): a Dhaka-based performance marketer who founded Boosting Agency BD in 2021. His story, values, and how he helps businesses grow.",
+      "priority": "0.9",
+      "changefreq": "monthly"
+    },
+    "services": {
+      "title": "Digital Marketing Services | Meta Ads, Google Ads, SEO, AI",
+      "description": "Fourteen services by Turjoy: Facebook & Instagram Ads, Google Ads, SEO, website and web app development, process and AI automation, branding, content and analytics.",
+      "priority": "0.9",
+      "changefreq": "monthly"
+    },
+    "results": {
+      "title": "Campaign Results | Verified Meta Ads Data by Turjoy",
+      "description": "Real Meta Ads results from campaigns managed by Turjoy: verified reach, leads and return on ad spend across 5000+ campaigns and $5M+ in managed spend.",
+      "priority": "0.9",
+      "changefreq": "weekly"
+    },
+    "process": {
+      "title": "My Process | Five Clear Steps From Strategy to Scale | Turjoy",
+      "description": "How Turjoy works with clients: a five-step process covering discovery, strategy, launch, optimization and scaling for measurable growth.",
+      "priority": "0.7",
+      "changefreq": "monthly"
+    },
+    "skills": {
+      "title": "Skills, Tools & Certifications | Turjoy",
+      "description": "Marketing, tracking, development and AI skills used by Turjoy: Meta Ads, Google Ads, Conversion API, GA4, SEO, automation tools and professional certifications.",
+      "priority": "0.7",
+      "changefreq": "monthly"
+    },
+    "experience": {
+      "title": "Experience & Journey | 6+ Years in Performance Marketing | Turjoy",
+      "description": "The career path of Siddiqur Rahman (Turjoy): from first campaigns to founding Boosting Agency BD in 2021 and managing $5M+ in ad spend.",
+      "priority": "0.7",
+      "changefreq": "monthly"
+    },
+    "agency": {
+      "title": "Boosting Agency BD | Digital Marketing Agency in Dhaka, Bangladesh",
+      "description": "Boosting Agency BD, founded in 2021 by Turjoy in Mirpur, Dhaka: Facebook and Instagram Ads, Google Ads, SEO, web design, branding, content and AI automation.",
+      "priority": "0.8",
+      "changefreq": "monthly"
+    },
+    "clients": {
+      "title": "Clients | 1000+ Happy Businesses Served by Turjoy",
+      "description": "Featured businesses that trust Turjoy and Boosting Agency BD for Meta Ads, Google Ads, websites and automation, from startups to established brands.",
+      "priority": "0.7",
+      "changefreq": "monthly"
+    },
+    "contact": {
+      "title": "Contact Turjoy | Hire a Digital Marketing Expert in Dhaka",
+      "description": "Start a project with Turjoy. Message on WhatsApp or call +880 1518 961899 to discuss Meta Ads, Google Ads, web development or AI automation for your business.",
+      "priority": "0.8",
+      "changefreq": "monthly"
+    }
+  },
+  "services": [
+    "Facebook & Instagram Ads",
+    "Google Ads Management",
+    "SEO Services",
+    "Website Development (Full-Stack)",
+    "Web App & Software Development",
+    "Business Process Automation",
+    "Digital Marketing Strategy",
+    "Branding & Design",
+    "Content & Video Production",
+    "AI Automation for Business",
+    "AI Agent Build",
+    "Lead Generation Campaigns",
+    "E-commerce Ads Scaling",
+    "Marketing Analytics & Tracking"
+  ]
+}

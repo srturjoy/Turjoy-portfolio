@@ -1,0 +1,125 @@
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Person",
+   "@id": "{{SITE}}/#person",
+   "name": "Siddiqur Rahman",
+   "alternateName": "Turjoy",
+   "jobTitle": "Founder & CEO, Digital Marketing Strategist",
+   "url": "{{SITE}}/",
+   "telephone": "+8801518961899",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Dhaka",
+    "addressCountry": "BD"
+   },
+   "worksFor": {
+    "@id": "https://boostingagencyofficial.site/#org"
+   },
+   "alumniOf": {
+    "@type": "CollegeOrUniversity",
+    "name": "Bangladesh University of Business and Technology (BUBT)"
+   },
+   "knowsAbout": [
+    "Performance marketing",
+    "Meta Ads",
+    "Google Ads",
+    "Conversion API",
+    "Google Analytics 4",
+    "Google Tag Manager",
+    "SEO",
+    "Web design",
+    "Branding",
+    "AI automation"
+   ],
+   "sameAs": [
+    "https://boostingagencyofficial.site/",
+    "https://www.facebook.com/profile.php?id=100087737575645"
+   ]
+  },
+  {
+   "@type": "Organization",
+   "@id": "https://boostingagencyofficial.site/#org",
+   "name": "Boosting Agency BD",
+   "url": "https://boostingagencyofficial.site/",
+   "foundingDate": "2021",
+   "founder": {
+    "@id": "{{SITE}}/#person"
+   },
+   "telephone": "+8801518961899",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Mirpur",
+    "addressLocality": "Dhaka",
+    "postalCode": "1216",
+    "addressCountry": "BD"
+   },
+   "sameAs": [
+    "https://www.facebook.com/boostingagencyofficial"
+   ],
+   "description": "Digital marketing agency: Facebook and Instagram Ads, Google Ads, SEO, web design, branding, content and AI automation."
+  },
+  {
+   "@type": "WebSite",
+   "@id": "{{SITE}}/#site",
+   "url": "{{SITE}}/",
+   "name": "Turjoy Portfolio",
+   "inLanguage": "en"
+  },
+  {
+   "@type": "ProfilePage",
+   "mainEntity": {
+    "@id": "{{SITE}}/#person"
+   },
+   "isPartOf": {
+    "@id": "{{SITE}}/#site"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Who is Turjoy?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Turjoy is the nickname of Siddiqur Rahman, a digital marketing strategist from Dhaka and the Founder & CEO of Boosting Agency BD."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What services does Turjoy offer?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Facebook and Instagram Ads, Google Ads, SEO, website and web app development, business process automation, branding, content and video, conversion tracking and analytics, and AI automation. Stated total reach: 1 billion+."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How much experience does Turjoy have?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "As stated by Turjoy: 6+ years, 5000+ campaigns run, 1000+ happy clients, $5M+ in ad spend managed and 1B+ total reach delivered."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Where is Boosting Agency BD located?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Mirpur, Dhaka-1216, Bangladesh."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How can I contact Turjoy?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "By WhatsApp or phone at +880 1518 961899."
+     }
+    }
+   ]
+  }
+ ]
+}

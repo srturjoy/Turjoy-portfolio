@@ -1,0 +1,15 @@
+{
+  "name": "turjoy-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Portfolio of Siddiqur Rahman (Turjoy), Founder & CEO of Boosting Agency BD. Static site for Cloudflare Pages.",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "preview": "npm run build && node scripts/serve.mjs",
+    "verify": "node scripts/verify.mjs",
+    "images": "node scripts/images.mjs",
+    "brand": "node scripts/brand.mjs"
+  }
+}
