@@ -631,3 +631,10 @@ nav{background:rgba(6,10,22,.86)}
 .hero .bio{color:#cfd8ec}
 .ceo{border-color:rgba(230,193,131,.45);background:rgba(10,22,48,.55);color:#dbe3f5}
 @media(max-width:820px){.page[data-p=home]{padding-top:0}.hero{padding-top:28px}.hero::before{opacity:.8}}
+
+/* Page transition: quiet dark fade with a thin gold progress line (replaces the full-screen colour wipe) */
+#curtain{transform:none;opacity:0;visibility:hidden;transition:opacity .3s ease,visibility 0s .3s;background:#060a16}
+#curtain.on{opacity:1;visibility:visible;transition:opacity .3s ease}
+#curtain span{font:600 .78rem/1 Inter,system-ui,sans-serif;letter-spacing:.34em;text-transform:uppercase;color:rgba(230,193,131,.85);text-shadow:none}
+#curtain::after{content:"";position:absolute;left:50%;top:calc(50% + 26px);width:0;height:1px;background:linear-gradient(90deg,transparent,#e6c183,transparent);transform:translateX(-50%);transition:width .34s ease}
+#curtain.on::after{width:min(220px,50vw)}
