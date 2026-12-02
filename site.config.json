@@ -82,5 +82,50 @@
     "Lead Generation Campaigns",
     "E-commerce Ads Scaling",
     "Marketing Analytics & Tracking"
+  ],
+  "agencyServices": [
+    {
+      "name": "Facebook & Instagram Ads",
+      "description": "Precision-targeted social advertising: audience targeting, A/B testing, retargeting, lead generation, catalog ads, Story and Reel ads."
+    },
+    {
+      "name": "Google Ads Management",
+      "description": "Search, Display, YouTube, Shopping and Performance Max campaigns plus remarketing."
+    },
+    {
+      "name": "SEO Services",
+      "description": "Technical SEO audits, on-page optimization, content strategy, link building, local and e-commerce SEO."
+    },
+    {
+      "name": "Web Design & Development",
+      "description": "Custom, mobile-responsive, high-converting websites, e-commerce, landing pages, speed optimization and CMS integration."
+    },
+    {
+      "name": "Digital Marketing Strategy",
+      "description": "Market research, competitor analysis, channel strategy, budget allocation, KPIs and a growth roadmap."
+    },
+    {
+      "name": "Branding & Design",
+      "description": "Logo and brand identity systems, guidelines, marketing collateral, social graphics and packaging design."
+    },
+    {
+      "name": "Content & Video Production",
+      "description": "Video production, social content, blog and article writing, copywriting, photography and animation."
+    },
+    {
+      "name": "AI Automation for Business",
+      "description": "Chatbots, marketing automation, AI analytics, customer service and email automation, CRM integration."
+    }
+  ],
+  "indexNowKey": "b7c1d9a45e2f4f6a8d3c0e5719a2b6f4",
+  "topics": [
+    "Meta Ads expert in Dhaka",
+    "Facebook ads agency Bangladesh",
+    "Google Ads specialist Bangladesh",
+    "digital marketing agency in Mirpur Dhaka",
+    "Conversion API and Meta Pixel setup",
+    "e-commerce ads Bangladesh",
+    "AI automation for business Bangladesh",
+    "web development Dhaka"
   ]
 }

@@ -61,6 +61,7 @@ For the permanent domain, edit `siteUrl` in `site.config.json`.
 - Google Search Console -> add the domain property -> verify (DNS TXT on Cloudflare) -> Sitemaps -> submit `sitemap.xml`.
 - URL Inspection -> Request indexing for `/` first, then the other routes.
 - Bing Webmaster Tools -> import from Search Console (also feeds ChatGPT search and Copilot).
+- Optional: run `node scripts/indexnow.mjs` after deploying to notify Bing/Yandex (key file `/<key>.txt` is already published).
 - Test: Rich Results Test (`/`), PageSpeed Insights (mobile), securityheaders.com, and https://yourdomain/llms.txt.
 - If you enable Cloudflare Web Analytics with the automatic snippet, add `https://static.cloudflareinsights.com` to
   `script-src` and `https://cloudflareinsights.com` to `connect-src` in `config/_headers.tpl`.

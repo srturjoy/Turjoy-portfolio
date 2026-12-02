@@ -17,7 +17,10 @@ const warn = [];
 const sub = (s) => s.replaceAll('{{SITE}}', SITE);
 const hash = (s) => createHash('sha256').update(s).digest('hex').slice(0, 10);
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
-const today = new Date().toISOString().slice(0, 10);
+import { execSync } from 'node:child_process';
+let today = new Date().toISOString().slice(0, 10);
+try { const g = execSync('git log -1 --format=%cs', { cwd: root, stdio: ['ignore', 'pipe', 'ignore'] }).toString().trim(); if (/^\d{4}-\d\d-\d\d$/.test(g)) today = g; } catch {} // stable lastmod = last commit date
+const routes = JSON.parse(readFileSync(join(root, 'content/routes.json'), 'utf8'));
 
 rmSync(dist, { recursive: true, force: true });
 mkdirSync(dist, { recursive: true });
@@ -70,18 +73,23 @@ person.image = `${SITE}/assets/img/turjoy-800.webp`;
 const org = base['@graph'].find((n) => n['@type'] === 'Organization');
 org.logo = `${SITE}/icon-512.png`;
 const web = base['@graph'].find((n) => n['@type'] === 'WebSite');
-web.name = cfg.siteName; web.publisher = { '@id': person['@id'] };
+web.name = cfg.siteName; web.publisher = { '@id': person['@id'] }; web.inLanguage = 'en';
+person.knowsLanguage = ['en', 'bn'];
+person.knowsAbout = [...new Set([...(person.knowsAbout || []), 'Meta Ads', 'Google Ads', 'Conversion API', 'Google Tag Manager', 'SEO', 'Web development', 'AI automation', 'Performance marketing', 'E-commerce marketing'])];
+org.knowsAbout = person.knowsAbout; org.areaServed = [{ '@type': 'Country', name: 'Bangladesh' }, 'Worldwide']; org.knowsLanguage = ['en', 'bn'];
+org.hasOfferCatalog = { '@type': 'OfferCatalog', name: 'Digital marketing, web and AI services', itemListElement: cfg.agencyServices.map((x) => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', name: x.name, description: x.description, provider: { '@id': org['@id'] }, areaServed: 'BD' } })) };
+const photo = { '@type': 'ImageObject', '@id': SITE + '/#photo', url: SITE + '/assets/img/turjoy-1035.webp', contentUrl: SITE + '/assets/img/turjoy-1035.webp', width: 1035, height: 1459, caption: 'Siddiqur Rahman (Turjoy), Founder & CEO of Boosting Agency BD', creditText: 'Siddiqur Rahman' };
 const faq = base['@graph'].find((n) => n['@type'] === 'FAQPage');
 const names = { home: 'Home', about: 'About', services: 'Services', results: 'Results', process: 'Process', skills: 'Skills', experience: 'Experience', agency: 'Agency', clients: 'Clients', contact: 'Contact' };
 const url = (id) => (id === 'home' ? `${SITE}/` : `${SITE}/${id}`);
 
 function graph(id) {
   const pg = cfg.pages[id];
-  const g = [person, org, web];
-  g.push({ '@type': id === 'about' || id === 'home' ? 'ProfilePage' : id === 'contact' ? 'ContactPage' : 'WebPage', '@id': url(id) + '#webpage', url: url(id), name: pg.title, description: pg.description, inLanguage: 'en', isPartOf: { '@id': web['@id'] }, about: { '@id': person['@id'] }, primaryImageOfPage: { '@type': 'ImageObject', url: SITE + cfg.ogImage, width: 1200, height: 630 }, ...(id !== 'home' ? { breadcrumb: { '@id': url(id) + '#breadcrumb' } } : {}), dateModified: today, ...(id === 'about' || id === 'home' ? { mainEntity: { '@id': person['@id'] } } : {}) });
+  const g = [person, org, web, photo];
+  g.push({ '@type': id === 'about' || id === 'home' ? 'ProfilePage' : id === 'contact' ? 'ContactPage' : 'WebPage', '@id': url(id) + '#webpage', url: url(id), name: pg.title, description: pg.description, inLanguage: 'en', isPartOf: { '@id': web['@id'] }, about: { '@id': person['@id'] }, primaryImageOfPage: { '@type': 'ImageObject', url: SITE + cfg.ogImage, width: 1200, height: 630 }, ...(id !== 'home' ? { breadcrumb: { '@id': url(id) + '#breadcrumb' } } : {}), dateModified: today, lastReviewed: today, ...(id === 'home' ? { speakable: { '@type': 'SpeakableSpecification', cssSelector: ['h1', '.bio'] } } : {}), ...(id === 'about' || id === 'home' ? { mainEntity: { '@id': person['@id'] } } : {}) });
   if (id !== 'home') g.push({ '@type': 'BreadcrumbList', '@id': url(id) + '#breadcrumb', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Home', item: url('home') }, { '@type': 'ListItem', position: 2, name: names[id], item: url(id) }] });
   if (id === 'home') g.push(faq);
-  if (id === 'services') g.push({ '@type': 'ItemList', '@id': url(id) + '#services', name: 'Digital marketing and AI services', itemListElement: cfg.services.map((s, i) => ({ '@type': 'ListItem', position: i + 1, item: { '@type': 'Service', name: s, provider: { '@id': org['@id'] }, areaServed: ['BD', 'Worldwide'], serviceType: s } })) });
+  if (id === 'services') g.push({ '@type': 'ItemList', '@id': url(id) + '#services', name: 'Digital marketing and AI services', itemListElement: [...cfg.agencyServices, ...cfg.services.filter((n) => /Web App|Process Automation|AI Agent|Lead Generation|E-commerce Ads|Analytics/.test(n)).map((n) => ({ name: n }))].map((x, i) => ({ '@type': 'ListItem', position: i + 1, item: { '@type': 'Service', name: x.name, ...(x.description ? { description: x.description } : {}), serviceType: x.name, provider: { '@id': org['@id'] }, areaServed: ['BD', 'Worldwide'] } })) });
   if (id === 'agency') g.push({ '@type': 'ProfessionalService', '@id': `${SITE}/agency#business`, name: 'Boosting Agency BD', url: 'https://boostingagencyofficial.site/', telephone: '+8801518961899', address: org.address, foundingDate: '2021', founder: { '@id': person['@id'] }, areaServed: 'BD' });
   return { '@context': 'https://schema.org', '@graph': g };
 }
@@ -97,7 +105,8 @@ function page(id) {
   const u = url(id);
   const html = body
     .replace(`<section class="page" data-p="${id}"`, `<section class="page on" data-p="${id}"`);
-  const bodyOut = id === 'home' ? html : html;
+  const sr = `<div class="sr-only" id="route-summary" data-route="${id}">${routes[id] || ''}</div>`;
+  const bodyOut = html.replace('<footer class="foot">', sr + '\n<footer class="foot">');
   return `<!doctype html>
 <html lang="en">
 <head>
@@ -110,6 +119,17 @@ function page(id) {
 <meta name="theme-color" content="${cfg.themeColor}">
 <meta name="color-scheme" content="dark">
 <link rel="canonical" href="${u}">
+<link rel="alternate" hreflang="en" href="${u}">
+<link rel="alternate" hreflang="x-default" href="${u}">
+<meta name="keywords" content="${esc(['Turjoy', 'Siddiqur Rahman', 'Boosting Agency BD', ...cfg.topics].join(', '))}">
+<meta name="application-name" content="Turjoy">
+<meta name="apple-mobile-web-app-title" content="Turjoy">
+<meta name="format-detection" content="telephone=no">
+<meta name="geo.region" content="BD-13">
+<meta name="geo.placename" content="Dhaka">
+<meta name="rating" content="general">
+<link rel="me" href="https://boostingagencyofficial.site/team/siddiqur-rahman-turjoy">
+<link rel="author" href="${SITE}/about">
 <meta property="og:type" content="${id === 'about' ? 'profile' : 'website'}">
 <meta property="og:site_name" content="${esc(cfg.siteName)}">
 <meta property="og:locale" content="en_US">
@@ -164,8 +184,8 @@ writeFileSync(join(dist, '404.html'), `<!doctype html><html lang="en"><head><met
 
 /* ---------- sitemap / robots / manifest / bot files ---------- */
 writeFileSync(join(dist, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-${ids.map((id) => `  <url><loc>${url(id)}</loc><lastmod>${today}</lastmod><changefreq>${cfg.pages[id].changefreq}</changefreq><priority>${cfg.pages[id].priority}</priority>${id === 'home' ? `<image:image><image:loc>${SITE}/assets/img/turjoy-1035.webp</image:loc><image:title>Siddiqur Rahman (Turjoy)</image:title></image:image>` : ''}</url>`).join('\n')}
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+${ids.map((id) => `  <url><loc>${url(id)}</loc><lastmod>${today}</lastmod><changefreq>${cfg.pages[id].changefreq}</changefreq><priority>${cfg.pages[id].priority}</priority><xhtml:link rel="alternate" hreflang="en" href="${url(id)}"/><image:image><image:loc>${id === 'home' || id === 'about' ? SITE + '/assets/img/turjoy-1035.webp' : SITE + cfg.ogImage}</image:loc><image:title>${id === 'home' || id === 'about' ? 'Siddiqur Rahman (Turjoy)' : names[id] + ' | Turjoy'}</image:title></image:image></url>`).join('\n')}
 </urlset>
 `);
 const bots = ['Googlebot', 'Bingbot', 'DuckDuckBot', 'Applebot', 'GPTBot', 'ChatGPT-User', 'OAI-SearchBot', 'ClaudeBot', 'Claude-User', 'Claude-SearchBot', 'anthropic-ai', 'PerplexityBot', 'Perplexity-User', 'Google-Extended', 'Applebot-Extended', 'Meta-ExternalAgent', 'Amazonbot', 'CCBot', 'cohere-ai', 'Bytespider', 'YouBot'];

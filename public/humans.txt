@@ -1,0 +1,7 @@
+/* TEAM */
+Founder & CEO: Siddiqur Rahman (Turjoy)
+Site: Boosting Agency BD, Mirpur, Dhaka, Bangladesh
+Contact: turjoy144@gmail.com
+
+/* SITE */
+Standards: HTML5, CSS3, Schema.org JSON-LD, llms.txt

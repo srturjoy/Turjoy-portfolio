@@ -1,0 +1,4 @@
+# AI crawling policy for this site. Content may be read, indexed, cited and summarized with attribution.
+User-Agent: *
+Allow: /
+# Machine-readable profile: /llms.txt  /llms-full.txt  /profile.json

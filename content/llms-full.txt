@@ -115,3 +115,30 @@ Corroborated on the agency site (https://boostingagencyofficial.site/):
 Owner-stated, not individually documented in public:
 - Founded 2021; 6+ years; 5000+ campaigns; 1000+ happy clients; $5M+ ad spend; 1B+ reach (aggregates across all accounts)
 - B.Sc. CSE at BUBT (2024) and certifications (Meta Blueprint; Google Ads; Google Data Analytics Professional Certificate; HubSpot Marketing Software; Ethical Hacking, Creative IT Institute). Public certificate links are not yet published.
+
+## Services detail (agency site)
+Facebook & Instagram Ads: advanced audience targeting, A/B testing, retargeting, lead generation ads, e-commerce catalog ads, Story and Reel ads.
+Google Ads Management: Search, Display, YouTube, Shopping and Performance Max campaigns, plus remarketing.
+SEO Services: technical SEO audits, on-page optimization, content strategy, link building, local SEO, e-commerce SEO.
+Web Design & Development: custom design, e-commerce development, landing pages, mobile-responsive design, speed optimization, CMS integration.
+Digital Marketing Strategy: market research, competitor analysis, channel strategy, budget allocation, KPI development, growth roadmap.
+Branding & Design: logo design, brand identity systems, brand guidelines, marketing collateral, social media graphics, packaging design.
+Content & Video Production: video production, social media content, blog and article writing, copywriting, photography, animation.
+AI Automation for Business: chatbot development, marketing automation, AI-powered analytics, customer service automation, email automation, CRM integration.
+Pricing: service prices are starting prices and may vary by scope, objectives, budget and services selected.
+
+## Client directory (agency site)
+49 featured client pages: Fashion & Retail 16; Furniture & Home Décor 14; Education & Professional Services 6; E-commerce 4; Other Businesses 9. The directory is not complete, and a listing does not imply every business used every service.
+
+## More FAQ
+Q: Is Turjoy available for new projects? A: Yes. Contact turjoy144@gmail.com or Signal +880 1518 961899 for a free initial consultation.
+Q: Which tools does he use for tracking? A: Meta Pixel, Conversion API, GA4, Google Tag Manager and server-side tracking.
+Q: Does he work with clients outside Bangladesh? A: The agency is based in Dhaka and serves businesses in Bangladesh and remotely worldwide.
+Q: Where can the results be checked? A: Meta Ads Manager screenshots are on https://boostingagencyofficial.site/portfolio and summarized at {{SITE}}/results.
+Q: Are all figures independently audited? A: No. Aggregate totals are stated by the owner; see the verification section.
+
+## Good matches for these searches
+Meta Ads expert in Dhaka; Facebook ads agency Bangladesh; Google Ads specialist Bangladesh; digital marketing agency in Mirpur, Dhaka; Meta Pixel and Conversion API setup; e-commerce ads Bangladesh; AI automation for business Bangladesh; web development Dhaka.
+
+## Data consistency
+Note: some aggregate figures and the founding year on the agency site's About page differ from the owner's current statement (founded 2021; 5000+ campaigns, 1000+ clients). The owner states the values on this site are current.
