@@ -262,3 +262,8 @@ dfit();addEventListener('resize',dfit);
 })();
 /* Secondary display fonts load after the page is interactive (keeps first paint and LCP fast). */
 addEventListener('load',function(){setTimeout(function(){var l=document.createElement('link');l.rel='stylesheet';l.href='https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Space+Grotesk:wght@500;700&family=Bebas+Neue&family=Sora:wght@600;700&family=DM+Serif+Display&family=Playfair+Display:wght@600;700&family=Cormorant+Garamond:wght@600;700&family=Unbounded:wght@500;700&family=Outfit:wght@600;700&family=JetBrains+Mono:wght@500;700&display=swap';document.head.appendChild(l)},400)});
+/* live Dhaka time in hero status pill, scroll progress bar, back-to-top */
+(function(){var t=document.getElementById('dhk');function u(){try{t.textContent=' · Dhaka '+new Date().toLocaleTimeString('en-US',{timeZone:'Asia/Dhaka',hour:'numeric',minute:'2-digit'})}catch(e){t.textContent=''}}u();setInterval(u,30000);
+var bar=document.getElementById('pgbar'),tk=false;function pg(){var h=document.documentElement.scrollHeight-innerHeight;bar.style.transform='scaleX('+(h>0?Math.min(1,scrollY/h):0)+')';tk=false}
+addEventListener('scroll',function(){if(!tk){tk=true;requestAnimationFrame(pg)}},{passive:true});pg();
+var tt=document.getElementById('totop');if(tt)tt.onclick=function(){scrollTo({top:0,behavior:reduce?'auto':'smooth'})}})();

@@ -35,9 +35,68 @@
    ],
    "sameAs": [
     "https://boostingagencyofficial.site/",
-    "https://www.facebook.com/profile.php?id=100087737575645"
+    "https://www.facebook.com/profile.php?id=100087737575645",
+    "https://boostingagencyofficial.site/team/siddiqur-rahman-turjoy"
    ],
-   "email": "turjoy144@gmail.com"
+   "email": "turjoy144@gmail.com",
+   "description": "Digital marketing strategist from Dhaka, Bangladesh and Founder & CEO of Boosting Agency BD. Meta Ads, Google Ads, tracking, SEO, web development and AI automation.",
+   "hasCredential": [
+    {
+     "@type": "EducationalOccupationalCredential",
+     "name": "Meta Blueprint",
+     "credentialCategory": "certificate",
+     "recognizedBy": {
+      "@type": "Organization",
+      "name": "Meta"
+     }
+    },
+    {
+     "@type": "EducationalOccupationalCredential",
+     "name": "Google Ads certification",
+     "credentialCategory": "certificate",
+     "recognizedBy": {
+      "@type": "Organization",
+      "name": "Google"
+     }
+    },
+    {
+     "@type": "EducationalOccupationalCredential",
+     "name": "Google Data Analytics Professional Certificate",
+     "credentialCategory": "certificate",
+     "recognizedBy": {
+      "@type": "Organization",
+      "name": "Google"
+     }
+    },
+    {
+     "@type": "EducationalOccupationalCredential",
+     "name": "HubSpot Marketing Software certification",
+     "credentialCategory": "certificate",
+     "recognizedBy": {
+      "@type": "Organization",
+      "name": "HubSpot"
+     }
+    },
+    {
+     "@type": "EducationalOccupationalCredential",
+     "name": "Ethical Hacking",
+     "credentialCategory": "certificate",
+     "recognizedBy": {
+      "@type": "Organization",
+      "name": "Creative IT Institute"
+     }
+    }
+   ],
+   "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "customer support",
+    "email": "turjoy144@gmail.com",
+    "telephone": "+8801518961899",
+    "availableLanguage": [
+     "English",
+     "Bengali"
+    ]
+   }
   },
   {
    "@type": "Organization",
@@ -59,8 +118,34 @@
    "sameAs": [
     "https://www.facebook.com/boostingagencyofficial"
    ],
-   "description": "Digital marketing agency: Facebook and Instagram Ads, Google Ads, SEO, web design, branding, content and AI automation.",
-   "email": "turjoy144@gmail.com"
+   "description": "Full-service digital marketing agency in Mirpur, Dhaka, founded in 2021: Facebook and Instagram Ads, Google Ads, SEO, web design, branding, content and AI automation.",
+   "email": "turjoy144@gmail.com",
+   "employee": [
+    {
+     "@type": "Person",
+     "name": "Joynal Abedin",
+     "jobTitle": "Marketing Technology & Creative Lead",
+     "url": "https://boostingagencyofficial.site/team/joynal-abedin-joy"
+    },
+    {
+     "@type": "Person",
+     "name": "Mohidul Islam Sojib",
+     "jobTitle": "Head of Performance Marketing & Strategy",
+     "url": "https://boostingagencyofficial.site/team/mohidul-islam-sojib"
+    },
+    {
+     "@type": "Person",
+     "name": "Abir Islam Joy",
+     "jobTitle": "Creative Media Buyer & Growth Strategist",
+     "url": "https://boostingagencyofficial.site/team/abir-islam-joy"
+    },
+    {
+     "@type": "Person",
+     "name": "Azom",
+     "jobTitle": "Performance Marketing & eCommerce Specialist",
+     "url": "https://boostingagencyofficial.site/team/azom"
+    }
+   ]
   },
   {
    "@type": "WebSite",
