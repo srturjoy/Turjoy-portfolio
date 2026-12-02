@@ -90,7 +90,7 @@ function graph(id) {
   if (id !== 'home') g.push({ '@type': 'BreadcrumbList', '@id': url(id) + '#breadcrumb', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Home', item: url('home') }, { '@type': 'ListItem', position: 2, name: names[id], item: url(id) }] });
   if (id === 'home') g.push(faq);
   if (id === 'services') g.push({ '@type': 'ItemList', '@id': url(id) + '#services', name: 'Digital marketing and AI services', itemListElement: [...cfg.agencyServices, ...cfg.services.filter((n) => /Web App|Process Automation|AI Agent|Lead Generation|E-commerce Ads|Analytics/.test(n)).map((n) => ({ name: n }))].map((x, i) => ({ '@type': 'ListItem', position: i + 1, item: { '@type': 'Service', name: x.name, ...(x.description ? { description: x.description } : {}), serviceType: x.name, provider: { '@id': org['@id'] }, areaServed: ['BD', 'Worldwide'] } })) });
-  if (id === 'agency') g.push({ '@type': 'ProfessionalService', '@id': `${SITE}/agency#business`, name: 'Boosting Agency BD', url: 'https://boostingagencyofficial.site/', telephone: '+8801518961899', address: org.address, foundingDate: '2021', founder: { '@id': person['@id'] }, areaServed: 'BD' });
+  if (id === 'agency') g.push({ '@type': 'ProfessionalService', '@id': `${SITE}/agency#business`, name: 'Boosting Agency BD', url: 'https://boostingagencyofficial.site/', telephone: '+8801518961899', address: org.address, foundingDate: '2020', founder: { '@id': person['@id'] }, areaServed: 'BD' });
   return { '@context': 'https://schema.org', '@graph': g };
 }
 

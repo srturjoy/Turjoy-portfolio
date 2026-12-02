@@ -103,7 +103,7 @@
    "@id": "https://boostingagencyofficial.site/#org",
    "name": "Boosting Agency BD",
    "url": "https://boostingagencyofficial.site/",
-   "foundingDate": "2021",
+   "foundingDate": "2020",
    "founder": {
     "@id": "{{SITE}}/#person"
    },
@@ -118,7 +118,7 @@
    "sameAs": [
     "https://www.facebook.com/boostingagencyofficial"
    ],
-   "description": "Full-service digital marketing agency in Mirpur, Dhaka, founded in 2021: Facebook and Instagram Ads, Google Ads, SEO, web design, branding, content and AI automation.",
+   "description": "Full-service digital marketing agency in Mirpur, Dhaka, founded in 2020: Facebook and Instagram Ads, Google Ads, SEO, web design, branding, content and AI automation.",
    "email": "turjoy144@gmail.com",
    "employee": [
     {
