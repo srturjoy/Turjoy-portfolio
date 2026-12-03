@@ -13,7 +13,7 @@ Source of truth: the portfolio (https://turjoy.boostingagencyofficial.site). Upd
 | 5 | Ad reach | 50M+ ad impressions | 1B+ total reach | About |
 | 6 | Ad spend | not shown | $5M+ (about 50 lakh USD) managed | About, Portfolio |
 | 7 | Team size | says "5 Experts", only 4 shown in carousel | show all 5 (Turjoy first) | About, team |
-| 8 | Counters | animated counters showed 0 when fetched as plain HTML | put the real number in the HTML, animate on top | home, About |
+| 8 | Counters | home page hero shows "0 Happy Clients", "0 Client Retention", "0 Ad Spend Managed" in the raw HTML (JavaScript animates them; crawlers and AI see 0) | put the real number in the HTML (1000+, retention %, $5M+), animate on top | home hero |
 | 9 | Services | 8 listed | add: Web App & Software Development, Business Process Automation, AI Agent Build, Lead Generation Campaigns, E-commerce Ads Scaling, Marketing Analytics & Tracking | Services |
 | 10 | Contact | phone and address only | add email turjoy144@gmail.com and Signal +880 1518 961899 | Contact, footer |
 | 11 | Certificates | listed by name, no links | add public links (Coursera / Credly / Meta Blueprint / HubSpot) | About |
