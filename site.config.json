@@ -65,6 +65,36 @@
       "description": "Start a project with Turjoy: email turjoy144@gmail.com, message on Signal or call +880 1518 961899 for Meta Ads, web development or AI automation.",
       "priority": "0.8",
       "changefreq": "monthly"
+    },
+    "years-experience": {
+      "title": "6+ Years of Experience Explained | Turjoy, Boosting Agency BD",
+      "description": "How Siddiqur Rahman (Turjoy) built 6+ years in digital marketing: timeline, skills, process and credentials behind Boosting Agency BD, founded 2020.",
+      "priority": "0.7",
+      "changefreq": "monthly"
+    },
+    "happy-clients": {
+      "title": "1,000+ Happy Clients Explained | Turjoy, Boosting Agency BD",
+      "description": "What 1,000+ happy clients means for Turjoy and Boosting Agency BD: industries served, how engagements work, and honest notes on the 49 featured clients.",
+      "priority": "0.7",
+      "changefreq": "monthly"
+    },
+    "campaigns-run": {
+      "title": "5,000+ Campaigns Run Explained | Turjoy Meta & Google Ads",
+      "description": "How 5,000+ campaigns were run: campaign types, the five-step process, tracking with Meta Pixel and CAPI, and verified Meta Ads Manager results.",
+      "priority": "0.7",
+      "changefreq": "monthly"
+    },
+    "ad-spend": {
+      "title": "$5M+ Ad Spend Managed Explained | Turjoy, Boosting Agency BD",
+      "description": "What $5M+ (about 50 lakh USD) in ad spend managed means: platforms, budget control, cost per result examples and honest notes on how to read it.",
+      "priority": "0.7",
+      "changefreq": "monthly"
+    },
+    "total-reach": {
+      "title": "1B+ Total Reach Explained | Turjoy, Boosting Agency BD",
+      "description": "What 1B+ total reach means, how reach is created across Meta and Google, how it connects to leads and sales, and how to read the figure honestly.",
+      "priority": "0.7",
+      "changefreq": "monthly"
     }
   },
   "services": [

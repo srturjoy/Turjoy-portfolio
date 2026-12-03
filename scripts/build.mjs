@@ -52,7 +52,7 @@ writeFileSync(join(dist, 'assets', jsName), jsSrc);
 /* ---------- body transforms ---------- */
 const ids = Object.keys(cfg.pages);
 let body = readFileSync(P('src/body.html'), 'utf8');
-body = body.replace(/href="#([a-z]+)"/g, (m, id) => ids.includes(id) ? `href="${id === 'home' ? '/' : '/' + id}"` : m);
+body = body.replace(/href="#([a-z-]+)"/g, (m, id) => ids.includes(id) ? `href="${id === 'home' ? '/' : '/' + id}"` : m);
 const IMG = '/assets/img/turjoy-';
 body = body
   .replace(/<img class="main" src="turjoy\.webp" width="1035" height="1459" alt="([^"]*)">/,
@@ -80,7 +80,7 @@ org.knowsAbout = person.knowsAbout; org.areaServed = [{ '@type': 'Country', name
 org.hasOfferCatalog = { '@type': 'OfferCatalog', name: 'Digital marketing, web and AI services', itemListElement: cfg.agencyServices.map((x) => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', name: x.name, description: x.description, provider: { '@id': org['@id'] }, areaServed: 'BD' } })) };
 const photo = { '@type': 'ImageObject', '@id': SITE + '/#photo', url: SITE + '/assets/img/turjoy-1035.webp', contentUrl: SITE + '/assets/img/turjoy-1035.webp', width: 1035, height: 1459, caption: 'Siddiqur Rahman (Turjoy), Founder & CEO of Boosting Agency BD', creditText: 'Siddiqur Rahman' };
 const faq = base['@graph'].find((n) => n['@type'] === 'FAQPage');
-const names = { home: 'Home', about: 'About', services: 'Services', results: 'Results', process: 'Process', skills: 'Skills', experience: 'Experience', agency: 'Agency', clients: 'Clients', contact: 'Contact' };
+const names = { home: 'Home', about: 'About', services: 'Services', results: 'Results', process: 'Process', skills: 'Skills', experience: 'Experience', agency: 'Agency', clients: 'Clients', contact: 'Contact', 'years-experience': 'Years of experience', 'happy-clients': 'Happy clients', 'campaigns-run': 'Campaigns run', 'ad-spend': 'Ad spend managed', 'total-reach': 'Total reach delivered' };
 const url = (id) => (id === 'home' ? `${SITE}/` : `${SITE}/${id}`);
 
 function graph(id) {
@@ -96,7 +96,7 @@ function graph(id) {
 
 /* ---------- head / page assembly ---------- */
 const FONTS = 'https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,700;1,6..96,500&family=Manrope:wght@400;500;600;700&display=swap';
-const bootJs = "(function(){var h=location.hash.replace(/^#\\/?/,'');if(h&&/^[a-z]+$/.test(h)&&location.pathname.replace(/\\/+$/,'')===''){location.replace(h==='home'?'/':'/'+h)}})();";
+const bootJs = "(function(){var h=location.hash.replace(/^#\\/?/,'');if(h&&/^[a-z-]+$/.test(h)&&location.pathname.replace(/\\/+$/,'')===''){location.replace(h==='home'?'/':'/'+h)}})();";
 const bootHash = 'sha256-' + createHash('sha256').update(bootJs).digest('base64');
 const seoData = Object.fromEntries(ids.map((id) => [id, { t: cfg.pages[id].title, d: cfg.pages[id].description, u: url(id) }]));
 
