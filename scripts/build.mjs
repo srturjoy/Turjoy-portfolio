@@ -96,7 +96,8 @@ function graph(id) {
 
 /* ---------- head / page assembly ---------- */
 const FONTS = 'https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,700;1,6..96,500&family=Manrope:wght@400;500;600;700&display=swap';
-const bootJs = "(function(){var h=location.hash.replace(/^#\\/?/,'');if(h&&/^[a-z-]+$/.test(h)&&location.pathname.replace(/\\/+$/,'')===''){location.replace(h==='home'?'/':'/'+h)}})();";
+const LEGACY = JSON.stringify(cfg.legacyHosts || []);
+const bootJs = "(function(){if(" + LEGACY + ".indexOf(location.hostname)>-1){location.replace(" + JSON.stringify(SITE) + "+location.pathname+location.search+location.hash);return}var h=location.hash.replace(/^#\\/?/,'');if(h&&/^[a-z-]+$/.test(h)&&location.pathname.replace(/\\/+$/,'')===''){location.replace(h==='home'?'/':'/'+h)}})();";
 const bootHash = 'sha256-' + createHash('sha256').update(bootJs).digest('base64');
 const seoData = Object.fromEntries(ids.map((id) => [id, { t: cfg.pages[id].title, d: cfg.pages[id].description, u: url(id) }]));
 

@@ -1,6 +1,6 @@
 # Boosting Agency BD site: what to update (checked 2 Dec 2026)
 
-Source of truth: the portfolio (https://turjoy.boostingagencyofficial.site). Update https://boostingagencyofficial.site/ to match, so search engines and AI see one consistent story.
+Source of truth: the portfolio (https://turjoy.site). Update https://boostingagencyofficial.site/ to match, so search engines and AI see one consistent story.
 
 ## Mismatches found
 
@@ -32,12 +32,12 @@ Source of truth: the portfolio (https://turjoy.boostingagencyofficial.site). Upd
 > Boosting Agency BD is a full-service digital marketing agency in Mirpur, Dhaka-1216, Bangladesh, founded in 2020 by Siddiqur Rahman (Turjoy). Services: Facebook & Instagram Ads, Google Ads, SEO, web design and development, branding, content and video, business and AI automation, analytics and tracking.
 
 ## Key facts (current, owner-confirmed)
-- Founder & CEO: Siddiqur Rahman (Turjoy), https://turjoy.boostingagencyofficial.site/
+- Founder & CEO: Siddiqur Rahman (Turjoy), https://turjoy.site/
 - 5000+ campaigns, 1000+ happy clients, $5M+ ad spend, 1B+ reach, 6+ years
 - 49 featured client pages, 44 Meta Ads Manager screenshots: /portfolio
 - Email: turjoy144@gmail.com; Signal / phone: +880 1518 961899
 - Team: Siddiqur Rahman (Founder & CEO); Joynal Abedin (Marketing Technology & Creative Lead); Mohidul Islam Sojib (Head of Performance Marketing & Strategy); Abir Islam Joy (Creative Media Buyer & Growth Strategist); Azom (Performance Marketing & eCommerce Specialist)
 
 ## Profile
-- Founder profile and structured data: https://turjoy.boostingagencyofficial.site/profile.json
+- Founder profile and structured data: https://turjoy.site/profile.json
 ```

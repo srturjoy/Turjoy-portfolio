@@ -1,5 +1,5 @@
 {
-  "siteUrl": "https://turjoy.boostingagencyofficial.site",
+  "siteUrl": "https://turjoy.site",
   "siteName": "Turjoy | Siddiqur Rahman",
   "author": "Siddiqur Rahman (Turjoy)",
   "twitterHandle": "",
@@ -20,7 +20,7 @@
     },
     "services": {
       "title": "Digital Marketing Services | Meta Ads, Google Ads, SEO, AI",
-      "description": "Fourteen services by Turjoy: Facebook & Instagram Ads, Google Ads, SEO, website and web app development, process and AI automation, branding, content and analytics.",
+      "description": "Fourteen services by Turjoy: Facebook & Instagram Ads, Google Ads, SEO, web and app development, automation, AI, branding, content and analytics.",
       "priority": "0.9",
       "changefreq": "monthly"
     },
@@ -157,5 +157,9 @@
     "e-commerce ads Bangladesh",
     "AI automation for business Bangladesh",
     "web development Dhaka"
+  ],
+  "legacyHosts": [
+    "turjoy.boostingagencyofficial.site",
+    "www.turjoy.site"
   ]
 }

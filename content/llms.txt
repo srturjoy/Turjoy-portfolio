@@ -26,6 +26,11 @@
 - [Agency]({{SITE}}/agency): Boosting Agency BD, mission, values and team
 - [Clients]({{SITE}}/clients): 49 featured client pages across fashion, furniture, e-commerce, education and local businesses
 - [Contact]({{SITE}}/contact)
+- [Years of experience, explained]({{SITE}}/years-experience): what 6+ years covers, timeline, skills and process
+- [Happy clients, explained]({{SITE}}/happy-clients): what 1,000+ clients means, industries, how engagements work
+- [Campaigns run, explained]({{SITE}}/campaigns-run): what 5,000+ campaigns means, types, process and verified results
+- [Ad spend managed, explained]({{SITE}}/ad-spend): what $5M+ means, platforms, budget control, cost per result examples
+- [Total reach, explained]({{SITE}}/total-reach): what 1B+ reach means and how to read it honestly
 
 ## External
 - [Boosting Agency BD](https://boostingagencyofficial.site/)

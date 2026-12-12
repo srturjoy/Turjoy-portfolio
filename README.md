@@ -49,12 +49,22 @@ For the permanent domain, edit `siteUrl` in `site.config.json`.
 2. Build settings: Framework preset **None**, Build command `npm run build`, Build output directory `dist`.
 3. Environment variable (optional): `NODE_VERSION = 22`.
 4. Save and deploy. Every push to `main` redeploys; other branches get preview URLs.
-5. Custom domains -> add `turjoy.boostingagencyofficial.site` (or your domain). If the domain's DNS is on Cloudflare the
+5. Custom domains -> add `turjoy.site` and `www.turjoy.site`. If the domain's DNS is on Cloudflare the
    CNAME is created automatically. Set `siteUrl` in `site.config.json` to the final domain.
 6. Optional: add a redirect rule from `www` to the apex domain (Rules -> Redirect Rules), and turn on
    Speed -> Optimization -> Brotli (default) and Always Use HTTPS.
 
 **Direct upload (no Git):** `npm run build && npx wrangler pages deploy dist --project-name turjoy-portfolio`.
+
+## Domain: turjoy.site (canonical) and migration from the old subdomain
+
+- Canonical host: `https://turjoy.site` (apex, no `www`, no trailing slash). `siteUrl` in `site.config.json` drives every canonical, sitemap, JSON-LD, OG and llms.txt URL.
+- `legacyHosts` in `site.config.json` (old subdomain and `www`) get a client-side fallback redirect to the canonical host. This is only a safety net.
+- Real 301s must be set in Cloudflare (Pages `_redirects` cannot match hostnames):
+  1. Pages -> Custom domains: add `turjoy.site` and `www.turjoy.site`.
+  2. Rules -> Redirect Rules -> Create rule: when Hostname equals `www.turjoy.site` **or** `turjoy.boostingagencyofficial.site`, dynamic redirect to `concat("https://turjoy.site", http.request.uri.path)`, status 301, preserve query string.
+  3. SSL/TLS -> Edge Certificates -> Always Use HTTPS on; Minimum TLS 1.2.
+- Google Search Console: add the `turjoy.site` Domain property (DNS TXT), submit `https://turjoy.site/sitemap.xml`, and if the old subdomain is a verified property use Settings -> Change of address.
 
 ## After the first deploy: Google and AI crawler checklist
 
