@@ -746,3 +746,53 @@ nav{background:rgba(6,10,22,.86)}
 
 .sp-b a.sp-card{display:block;color:inherit;text-decoration:none;transition:transform .25s}.sp-b a.sp-card:hover{transform:translateY(-3px)}
 .sp-kv dt a,.sp-kv dd a{color:var(--fg)}
+
+/* company profile pages: aurora, shimmer, spotlight, staggered reveals */
+.page[data-co] .wrap{position:relative;z-index:1}
+.page[data-co]::before,.page[data-co]::after{content:"";position:absolute;pointer-events:none;border-radius:50%;z-index:0;will-change:transform}
+.page[data-co]::before{width:620px;height:620px;left:-180px;top:-160px;background:radial-gradient(circle,var(--t1),transparent 66%);opacity:.3;animation:coDrift 20s ease-in-out infinite alternate}
+.page[data-co]::after{width:560px;height:560px;right:-160px;top:90px;background:radial-gradient(circle,var(--t2),transparent 66%);opacity:.34;animation:coDrift 26s ease-in-out infinite alternate-reverse}
+@keyframes coDrift{to{transform:translate(110px,70px) scale(1.18)}}
+.page[data-co=it] .wrap::before{content:"";position:absolute;left:-40px;right:-40px;top:-92px;height:760px;z-index:-1;pointer-events:none;background-image:linear-gradient(rgba(255,255,255,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.055) 1px,transparent 1px);background-size:46px 46px;-webkit-mask-image:linear-gradient(#000,transparent 78%);mask-image:linear-gradient(#000,transparent 78%)}
+.page[data-co=it] .wrap::after{content:"";position:absolute;left:-40px;right:-40px;top:-92px;height:2px;z-index:-1;pointer-events:none;background:linear-gradient(90deg,transparent,var(--t1),transparent);box-shadow:0 0 18px var(--t1);animation:coScan 8s linear infinite}
+@keyframes coScan{0%{transform:translateY(0);opacity:0}8%{opacity:.9}92%{opacity:.9}100%{transform:translateY(720px);opacity:0}}
+.page[data-co=bd] .wrap::before{content:"";position:absolute;left:-40px;right:-40px;top:-92px;height:760px;z-index:-1;pointer-events:none;background:repeating-linear-gradient(115deg,rgba(230,193,131,.07) 0 1px,transparent 1px 38px);-webkit-mask-image:linear-gradient(#000,transparent 78%);mask-image:linear-gradient(#000,transparent 78%)}
+.page[data-co] .sp-big{background:linear-gradient(110deg,var(--d1,var(--t1)),var(--t1),var(--t2),var(--t1),var(--d1,var(--t1)));background-size:260% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:coShine 7s linear infinite,coGlow 4.5s ease-in-out infinite alternate}
+@keyframes coShine{to{background-position:260% 0}}
+@keyframes coGlow{from{filter:drop-shadow(0 0 6px color-mix(in srgb,var(--t1) 25%,transparent))}to{filter:drop-shadow(0 0 30px color-mix(in srgb,var(--t1) 60%,transparent))}}
+.page[data-co] .eyebrow{position:relative}
+.page[data-co] .sp-glance>div,.page[data-co] .sp-cta,.page[data-co] .sp-rel{background:linear-gradient(145deg,var(--d1,var(--t1)),var(--t2))}
+.page[data-co] .sp-glance>div,.page[data-co] .sp-card,.page[data-co] .sp-rel,.page[data-co] .sp-steps li{position:relative;overflow:hidden;transition:transform .3s,box-shadow .3s,border-color .3s,filter .9s}
+.page[data-co] .sp-glance>div{box-shadow:0 12px 34px color-mix(in srgb,var(--t2) 30%,transparent)}
+.page[data-co] .sp-glance>div::after,.page[data-co] .sp-card::after,.page[data-co] .sp-rel::after,.page[data-co] .sp-steps li::after,.co::after{content:"";position:absolute;inset:0;pointer-events:none;border-radius:inherit;background:radial-gradient(240px circle at var(--mx,50%) var(--my,-60%),rgba(255,255,255,.26),transparent 62%);opacity:0;transition:opacity .3s}
+.page[data-co] .sp-glance>div:hover::after,.page[data-co] .sp-card:hover::after,.page[data-co] .sp-rel:hover::after,.page[data-co] .sp-steps li:hover::after,.co:hover::after{opacity:1}
+.page[data-co] .sp-glance>div:hover,.page[data-co] .sp-card:hover{transform:translateY(-4px)}
+.page[data-co] .sp-card:hover{border-color:var(--t1);box-shadow:0 14px 34px color-mix(in srgb,var(--t2) 28%,transparent)}
+.page[data-co] .sp-n{background:linear-gradient(135deg,var(--t1),var(--t2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.page[data-co] .sp-b h3::after{content:"";display:block;width:0;height:3px;border-radius:3px;margin-top:9px;background:linear-gradient(90deg,var(--t1),var(--t2));transition:width .9s .25s cubic-bezier(.2,.8,.2,1)}
+.page[data-co] .sp-sec.in .sp-b h3::after{width:64px}
+.page[data-co] .sp-chips span{transform:translateY(12px) scale(.94);filter:blur(3px);transition:transform .55s cubic-bezier(.2,.8,.2,1),filter .55s,border-color .25s,box-shadow .25s,background .25s}
+.page[data-co] .sp-sec.in .sp-chips span{transform:none;filter:none}
+.page[data-co] .sp-chips span:hover{transform:translateY(-3px);border-color:var(--t1);background:color-mix(in srgb,var(--t1) 16%,transparent);box-shadow:0 8px 22px color-mix(in srgb,var(--t1) 26%,transparent)}
+.sp-sec.in .sp-chips span:nth-child(1){transition-delay:45ms}.sp-sec.in .sp-chips span:nth-child(2){transition-delay:90ms}.sp-sec.in .sp-chips span:nth-child(3){transition-delay:135ms}.sp-sec.in .sp-chips span:nth-child(4){transition-delay:180ms}.sp-sec.in .sp-chips span:nth-child(5){transition-delay:225ms}.sp-sec.in .sp-chips span:nth-child(6){transition-delay:270ms}.sp-sec.in .sp-chips span:nth-child(7){transition-delay:315ms}.sp-sec.in .sp-chips span:nth-child(8){transition-delay:360ms}.sp-sec.in .sp-chips span:nth-child(9){transition-delay:405ms}.sp-sec.in .sp-chips span:nth-child(10){transition-delay:450ms}.sp-sec.in .sp-chips span:nth-child(11){transition-delay:495ms}.sp-sec.in .sp-chips span:nth-child(12){transition-delay:540ms}.sp-sec.in .sp-chips span:nth-child(13){transition-delay:585ms}.sp-sec.in .sp-chips span:nth-child(14){transition-delay:630ms}
+.page[data-co] .sp-steps{position:relative}
+.page[data-co] .sp-steps::before{content:"";position:absolute;left:29px;top:30px;bottom:30px;width:2px;border-radius:2px;background:linear-gradient(var(--t1),var(--t2));transform-origin:top;transform:scaleY(0);transition:transform 1.3s .25s cubic-bezier(.2,.8,.2,1)}
+.page[data-co] .sp-sec.in .sp-steps::before{transform:scaleY(1)}
+.page[data-co] .sp-steps li{transform:translateX(-22px);filter:blur(3px)}
+.page[data-co] .sp-sec.in .sp-steps li{transform:none;filter:none}
+.page[data-co] .sp-steps li::before{z-index:1;box-shadow:0 0 0 5px rgba(9,12,26,.9),0 0 18px color-mix(in srgb,var(--t1) 55%,transparent)}
+.page[data-co] .sp-steps li:hover{border-color:var(--t1);transform:translateX(5px)}
+.sp-sec.in .sp-steps li:nth-child(1),.sp-sec.in .sp-tl li:nth-child(1){transition-delay:310ms}.sp-sec.in .sp-steps li:nth-child(2),.sp-sec.in .sp-tl li:nth-child(2){transition-delay:420ms}.sp-sec.in .sp-steps li:nth-child(3),.sp-sec.in .sp-tl li:nth-child(3){transition-delay:530ms}.sp-sec.in .sp-steps li:nth-child(4),.sp-sec.in .sp-tl li:nth-child(4){transition-delay:640ms}.sp-sec.in .sp-steps li:nth-child(5),.sp-sec.in .sp-tl li:nth-child(5){transition-delay:750ms}.sp-sec.in .sp-steps li:nth-child(6),.sp-sec.in .sp-tl li:nth-child(6){transition-delay:860ms}
+.page[data-co] .sp-kv dd,.page[data-co] .sp-kv dt{transition:background .25s}
+.page[data-co] .sp-kv dt:hover,.page[data-co] .sp-kv dt:hover+dd{background:color-mix(in srgb,var(--t1) 12%,transparent)}
+.page[data-co] .sp-rel:hover{transform:translateY(-5px);box-shadow:0 16px 36px color-mix(in srgb,var(--t2) 38%,transparent)}
+.page[data-co] .sp-cta{background-size:240% 100%;background-image:linear-gradient(115deg,var(--d1,var(--t1)),var(--t2),var(--d1,var(--t1)));animation:coShine 12s linear infinite;box-shadow:0 22px 60px color-mix(in srgb,var(--t2) 34%,transparent)}
+.page[data-co] .btn{position:relative;overflow:hidden}
+.page[data-co] .btn::after{content:"";position:absolute;top:0;bottom:0;left:-70%;width:45%;transform:skewX(-20deg);background:linear-gradient(90deg,transparent,rgba(255,255,255,.55),transparent);transition:left .7s}
+.page[data-co] .btn:hover::after{left:130%}
+.page[data-co] .sp-hero h2{background:linear-gradient(100deg,#fff 30%,var(--t1));-webkit-background-clip:text;background-clip:text;color:transparent}
+.co{overflow:hidden;background-size:190% 190%;animation:coMove 10s ease-in-out infinite alternate}
+@keyframes coMove{to{background-position:100% 100%}}
+.co .more{position:relative;z-index:1;transition:background .25s,transform .25s}.co:hover .more{transform:translateX(4px)}
+.co>*{position:relative;z-index:1}
+@media(max-width:820px){.page[data-co]::before{width:380px;height:380px;left:-140px}.page[data-co]::after{width:340px;height:340px;right:-140px}.page[data-co=it] .wrap::before,.page[data-co=bd] .wrap::before{height:520px}@keyframes coScan{100%{transform:translateY(480px);opacity:0}}.page[data-co] .sp-steps::before{left:29px}}

@@ -272,3 +272,6 @@ addEventListener('load',function(){setTimeout(function(){var l=document.createEl
 var bar=document.getElementById('pgbar'),tk=false;function pg(){var h=document.documentElement.scrollHeight-innerHeight;bar.style.transform='scaleX('+(h>0?Math.min(1,scrollY/h):0)+')';tk=false}
 addEventListener('scroll',function(){if(!tk){tk=true;requestAnimationFrame(pg)}},{passive:true});pg();
 var tt=document.getElementById('totop');if(tt)tt.onclick=function(){scrollTo({top:0,behavior:reduce?'auto':'smooth'})}})();
+
+/* spotlight glow that follows the pointer on company-page cards (hover devices only) */
+(function(){if(!window.matchMedia||!matchMedia('(hover:hover)').matches)return;document.addEventListener('pointermove',function(e){var t=e.target.closest&&e.target.closest('[data-co] .sp-glance>div,[data-co] .sp-card,[data-co] .sp-rel,[data-co] .sp-steps li,.co');if(!t)return;var r=t.getBoundingClientRect();t.style.setProperty('--mx',(e.clientX-r.left)+'px');t.style.setProperty('--my',(e.clientY-r.top)+'px')},{passive:true})})();
