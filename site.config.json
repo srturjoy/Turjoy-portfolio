@@ -95,6 +95,18 @@
       "description": "What 1B+ total reach means, how reach is created across Meta and Google, how it connects to leads and sales, and how to read the figure honestly.",
       "priority": "0.7",
       "changefreq": "monthly"
+    },
+    "mahaa-digital-it": {
+      "title": "Mahaa Digital IT: All IT Services Company by Turjoy",
+      "description": "Mahaa Digital IT is an all-in-one IT services company founded on 31 December 2026 by Siddiqur Rahman (Turjoy), founder of Boosting Agency BD.",
+      "priority": "0.8",
+      "changefreq": "monthly"
+    },
+    "boosting-agency-bd": {
+      "title": "Boosting Agency BD Company Profile | Digital Marketing, Dhaka",
+      "description": "Company profile of Boosting Agency BD, the Dhaka digital marketing agency founded in 2020 by Turjoy: services, team of five, process, results and contact.",
+      "priority": "0.8",
+      "changefreq": "monthly"
     }
   },
   "services": [
@@ -156,7 +168,10 @@
     "Conversion API and Meta Pixel setup",
     "e-commerce ads Bangladesh",
     "AI automation for business Bangladesh",
-    "web development Dhaka"
+    "web development Dhaka",
+    "Mahaa Digital IT",
+    "IT services company Bangladesh",
+    "IT services Dhaka"
   ],
   "legacyHosts": [
     "turjoy.boostingagencyofficial.site",

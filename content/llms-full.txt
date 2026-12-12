@@ -77,7 +77,13 @@ Meta Blueprint; Google Ads; Google Data Analytics Professional Certificate (Goog
 - Earlier: Digital Marketing Specialist, Robo Tech Valley (Dhaka)
 - 2024: B.Sc. Computer Science & Engineering, BUBT
 
+## Mahaa Digital IT
+Mahaa Digital IT is an all-in-one IT services company founded on 31 December 2026 by Siddiqur Rahman (Turjoy). Website: https://mahaadigitalit.site/ . Page on this site: {{SITE}}/mahaa-digital-it
+Scope (as stated by Turjoy): all IT services, including website, software and app development, UI/UX, hosting and cloud, IT support, networking, cybersecurity, databases, automation and AI tools. The current service list is on the company website.
+It is a separate company from Boosting Agency BD (digital marketing, founded 2020).
+
 ## Boosting Agency BD
+Profile page on this site: {{SITE}}/boosting-agency-bd . Website: https://boostingagencyofficial.site/
 Mission: give businesses of all sizes digital marketing solutions that drive growth, revenue and lasting brand value.
 Vision: become the most trusted digital marketing partner for businesses in South Asia.
 Values: innovation, transparency, excellence, collaboration.

@@ -298,5 +298,22 @@
     "experience_years": "10+",
     "ad_impressions": "50M+",
     "founder_experience": "5+ years"
-  }
+  },
+  "companies": [
+    {
+      "name": "Boosting Agency BD",
+      "role": "Founder & CEO",
+      "founded": "2020",
+      "type": "Digital marketing agency",
+      "url": "https://boostingagencyofficial.site/"
+    },
+    {
+      "name": "Mahaa Digital IT",
+      "role": "Founder",
+      "founded": "2026-12-31",
+      "type": "IT services company (all IT services)",
+      "url": "https://mahaadigitalit.site/",
+      "page": "{{SITE}}/mahaa-digital-it"
+    }
+  ]
 }

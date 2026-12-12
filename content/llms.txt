@@ -5,6 +5,7 @@
 ## Key facts
 - Name: Siddiqur Rahman, nickname Turjoy
 - Role: Founder & CEO, Boosting Agency BD (founded 2020)
+- Also founder of Mahaa Digital IT, an all-in-one IT services company founded 31 December 2026: https://mahaadigitalit.site/
 - Experience: 6+ years
 - Campaigns run: 5000+
 - Happy clients: 1000+
@@ -26,6 +27,8 @@
 - [Agency]({{SITE}}/agency): Boosting Agency BD, mission, values and team
 - [Clients]({{SITE}}/clients): 49 featured client pages across fashion, furniture, e-commerce, education and local businesses
 - [Contact]({{SITE}}/contact)
+- [Boosting Agency BD profile]({{SITE}}/boosting-agency-bd): company profile of the Dhaka digital marketing agency founded 2020 (website: https://boostingagencyofficial.site/)
+- [Mahaa Digital IT]({{SITE}}/mahaa-digital-it): all-in-one IT services company founded by Turjoy on 31 December 2026 (website: https://mahaadigitalit.site/)
 - [Years of experience, explained]({{SITE}}/years-experience): what 6+ years covers, timeline, skills and process
 - [Happy clients, explained]({{SITE}}/happy-clients): what 1,000+ clients means, industries, how engagements work
 - [Campaigns run, explained]({{SITE}}/campaigns-run): what 5,000+ campaigns means, types, process and verified results

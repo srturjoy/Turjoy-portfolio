@@ -226,7 +226,7 @@ function bindTilt(){$$('.tilt').forEach(function(c){if(c._t)return;c._t=1;c.addE
 bindTilt();
 
 /* routing */
-var SUBP=[["years-experience", "Years of experience", "#f6c453", "#ff7a18"], ["happy-clients", "Happy clients", "#ec4899", "#7c3aed"], ["campaigns-run", "Campaigns run", "#10b981", "#0ea5e9"], ["ad-spend", "Ad spend managed", "#ff6a00", "#e11d48"], ["total-reach", "Total reach delivered", "#06b6d4", "#4f46e5"]],ALLP=PAGES.concat(SUBP);SUBP.forEach(function(p){ACC[p[0]]=p[2];DISP[p[0]]=({'years-experience':"'Playfair Display',serif",'happy-clients':"'Unbounded',sans-serif",'campaigns-run':"'Sora',sans-serif",'ad-spend':"'Bebas Neue',sans-serif",'total-reach':"'Syne',sans-serif"})[p[0]]});
+var SUBP=[["years-experience", "Years of experience", "#f6c453", "#ff7a18"], ["happy-clients", "Happy clients", "#ec4899", "#7c3aed"], ["campaigns-run", "Campaigns run", "#10b981", "#0ea5e9"], ["ad-spend", "Ad spend managed", "#ff6a00", "#e11d48"], ["total-reach", "Total reach delivered", "#06b6d4", "#4f46e5"], ["mahaa-digital-it", "Mahaa Digital IT", "#22d3ee", "#6366f1"], ["boosting-agency-bd", "Boosting Agency BD", "#e6c183", "#e0531f"]],ALLP=PAGES.concat(SUBP);SUBP.forEach(function(p){ACC[p[0]]=p[2];DISP[p[0]]=({'years-experience':"'Playfair Display',serif",'happy-clients':"'Unbounded',sans-serif",'campaigns-run':"'Sora',sans-serif",'ad-spend':"'Bebas Neue',sans-serif",'total-reach':"'Syne',sans-serif",'mahaa-digital-it':"'Space Grotesk',sans-serif",'boosting-agency-bd':"'Bodoni Moda',serif"})[p[0]]});
 var ids=ALLP.map(function(p){return p[0]}),busy=false;
 var curId='',SEOD=(function(){try{return JSON.parse(document.getElementById('seo-data').textContent)}catch(e){return null}})();
 function hp(id){return id==='home'?'/':'/'+id}
