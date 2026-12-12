@@ -1,5 +1,6 @@
 # Cloudflare Pages custom headers (generated into dist/_headers by scripts/build.mjs)
 /*
+  Link: </sitemap.xml>; rel="sitemap"; type="application/xml", </llms.txt>; rel="alternate"; type="text/plain"; title="llms.txt", </profile.json>; rel="alternate"; type="application/json"; title="Structured profile"
   Content-Security-Policy: default-src 'self'; script-src 'self' '{{BOOT_HASH}}'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; media-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests
   X-Content-Type-Options: nosniff
   X-Frame-Options: DENY

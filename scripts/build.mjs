@@ -163,7 +163,7 @@ ${cfg.twitterHandle ? `<meta name="twitter:site" content="${cfg.twitterHandle}">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
-<link rel="sitemap" type="application/xml" href="/sitemap.xml">
+${cfg.googleSiteVerification ? `<meta name="google-site-verification" content="${cfg.googleSiteVerification}">\n` : ''}<link rel="sitemap" type="application/xml" href="/sitemap.xml">
 <link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt">
 <link rel="alternate" type="text/plain" href="/llms-full.txt" title="Full profile (plain text)">
 <link rel="alternate" type="application/json" href="/profile.json" title="Structured profile">
